@@ -1,0 +1,6 @@
+# binaries
+/chaindb
+
+# claude
+.claude
+claude.md
